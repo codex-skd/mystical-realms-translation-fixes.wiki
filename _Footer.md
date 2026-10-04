@@ -1,0 +1,1 @@
+Mystical Realms Translation & Fixes is original work by Stalking Dragons, released under All Rights Reserved. Its translations and four upstream fixes are its own; the content it derives from other mods remains under those authors' licences. Not affiliated with or endorsed by them. See Credits and License.
