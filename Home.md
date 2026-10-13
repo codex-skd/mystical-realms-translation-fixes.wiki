@@ -37,3 +37,7 @@ Issues: <https://github.com/codex-skd/mystical-realms-translation-fixes/issues>
 - [Server Setup](Server-Setup) — serving it to clients automatically with `resource-pack-sha1`.
 - [Compatibility](Compatibility) — what it needs, and what it will not do.
 - [Credits and License](Credits-and-License) — **read this one**: this pack derives its content from 93 other mods.
+
+---
+
+Mystical Realms Translation & Fixes is original work by Stalking Dragons, released under All Rights Reserved. Its translations and four upstream fixes are its own; the content it derives from other mods remains under those authors' licences. Not affiliated with or endorsed by them. See Credits and License.
